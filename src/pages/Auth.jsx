@@ -43,7 +43,7 @@ const handleLogin = async (e) => {
 
     if (response.status === "fail") throw new Error(response.message);
 
-    // Normalize role: map "staff" -> "admin", convert to lowercase
+    // Normalize role: map "staff" - "admin", convert to lowercase
     const backendRole = response.data.user.role.toLowerCase();
     const normalizedRole = backendRole === "staff" ? "admin" : backendRole;
 
@@ -57,9 +57,6 @@ const handleLogin = async (e) => {
       title: "Success",
       description: "Logged in successfully",
     });
-
-    // Debug: check stored user
-    // console.log("User stored in localStorage:", JSON.parse(localStorage.getItem("user")));
 
     // Navigate to dashboard based on role
     if (normalizedRole === "student") navigate("/student-dashboard");
@@ -99,10 +96,6 @@ const handleLogin = async (e) => {
       toast({ title: "Error", description: err.message, variant: "destructive" });
     }
   };
-
-
-
-
 
   const RoleIcon = role === "student" ? GraduationCap : Users;
 

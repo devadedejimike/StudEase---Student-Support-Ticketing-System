@@ -14,7 +14,7 @@ const StaffDashboard = () => {
 
   const [user, setUser] = useState(null);
   const [tickets, setTickets] = useState([]);
-  const [filter, setFilter] = useState("total"); // NEW: track active filter
+  const [filter, setFilter] = useState("total"); 
 
   useEffect(() => {
     const userData = localStorage.getItem("user");
@@ -51,7 +51,6 @@ const StaffDashboard = () => {
 
   const stats = getStatusStats();
 
-  // NEW: apply filter
   const filteredTickets = filter === "total" ? tickets : tickets.filter(t => t.status === filter);
 
   if (!user) return <div>Loading...</div>;

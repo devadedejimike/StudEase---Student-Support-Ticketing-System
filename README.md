@@ -24,7 +24,7 @@ Absolutely! Here's the **complete README.md** in one copy-paste-ready block for 
 
 ### General
 - Role-based authentication (Student / Admin).
-- TailwindCSS with HSL-based design system for light/dark themes.
+- TailwindCSS with HSL-based design system.
 - Smooth animations and transitions using Tailwind and `tailwindcss-animate`.
 - Persistent state for logged-in users using `localStorage`.
 
@@ -37,9 +37,8 @@ Absolutely! Here's the **complete README.md** in one copy-paste-ready block for 
 - **Icons:** Lucide React
 - **State Management:** React Hooks (`useState`, `useEffect`)
 - **Notifications:** Custom toast notifications
-- **Design System:** Fully HSL-based color variables with dark mode support
-- **Build Tool:** Vite / Create React App (depending on setup)
-
+- **Design System:** Fully HSL-based color variables
+- **Build Tool:** Vite 
 ---
 
 ## Project Structure
@@ -55,49 +54,11 @@ src/
 ├─ index.jsx       # App entry point
 └─ tailwind.config.js
 
-````
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js >= 18.x
-- npm or yarn
-- Git
-
-### Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/studease.git
-cd studease
-````
-
-2. Install dependencies:
-
-```bash
-npm install
-# or
-yarn install
-```
-
-3. Start the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-```
-
-4. Open your browser at `http://localhost:5173` (Vite) or `http://localhost:3000` (CRA).
-
 ---
 
 ## Usage
 
+* Register as a **student** to be able to login
 * Log in as a **student** to submit tickets and track them.
 * Log in as an **admin** to view all tickets, update statuses, and manage comments.
 * Use the dashboard filters to quickly view tickets by status.
@@ -108,27 +69,11 @@ yarn dev
 ## Customization
 
 * **Colors & Theme:** All colors are defined in HSL in `app.css` for easy customization.
-* **Dark Mode:** Toggle dark mode by adding/removing the `dark` class on `<html>` or `<body>`.
 * **Tailwind Extensions:** All extended colors, border radius, and animations are defined in `tailwind.config.js`.
 
 ---
 
-## Contributing
 
-1. Fork the repository.
-2. Create a new branch: `git checkout -b feature/my-feature`
-3. Make your changes.
-4. Commit your changes: `git commit -m "Add my feature"`
-5. Push to the branch: `git push origin feature/my-feature`
-6. Open a Pull Request.
-
----
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
 
 ## Contact
 

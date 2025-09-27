@@ -57,9 +57,9 @@ const Index = () => {
           </Card>
         </div>
 
-        <div className="mt-12 text-sm text-muted-foreground">
+        {/* <div className="mt-12 text-sm text-muted-foreground">
           Need help? Contact IT Support at support@ddts.edu
-        </div>
+        </div> */}
       </div>
     </div>
   );
